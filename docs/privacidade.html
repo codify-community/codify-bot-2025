@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidade · Codify Bot</title>
+  <meta name="description" content="Política de Privacidade do Codify Bot, o bot oficial da Codify Community no Discord.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="inner">
+      <a class="brand" href="./"><span class="dot"></span>Codify Bot</a>
+      <nav class="links">
+        <a href="termos.html">Termos de Serviço</a>
+        <a href="privacidade.html" aria-current="page">Política de Privacidade</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>Política de Privacidade</h1>
+    <p class="updated">Última atualização: 4 de dezembro de 2026</p>
+
+    <nav class="toc" aria-label="Sumário">
+      <strong>Sumário</strong>
+      <ol>
+        <li><a href="#quem">Quem somos</a></li>
+        <li><a href="#acesso">O que o bot acessa</a></li>
+        <li><a href="#armazenados">Dados que armazenamos</a></li>
+        <li><a href="#site">Lista de staff e boosters</a></li>
+        <li><a href="#base">Por que usamos os dados</a></li>
+        <li><a href="#compartilhamento">Compartilhamento com terceiros</a></li>
+        <li><a href="#retencao">Por quanto tempo guardamos</a></li>
+        <li><a href="#seguranca">Segurança</a></li>
+        <li><a href="#direitos">Seus direitos</a></li>
+        <li><a href="#menores">Crianças e adolescentes</a></li>
+        <li><a href="#alteracoes">Alterações nesta política</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="quem">1. Quem somos</h2>
+    <p>O <strong>Codify Bot</strong> (“bot”) é o bot privado do servidor <strong>Codify Community</strong> no Discord, mantido pela própria Codify Community (“nós”). Esta política explica quais dados o bot trata, por quê e quais são os seus direitos, conforme a Lei Geral de Proteção de Dados (Lei nº 13.709/2018, “LGPD”).</p>
+
+    <div class="callout">
+      <p>Resumo: o bot guarda apenas o mínimo necessário, sempre ligado ao seu <strong>ID do Discord</strong>. <strong>Não</strong> guardamos o conteúdo das suas mensagens, seu e-mail, seu IP nem nenhum dado de pagamento, e <strong>não</strong> vendemos nenhum dado.</p>
+    </div>
+
+    <h2 id="acesso">2. O que o bot acessa</h2>
+    <p>Para funcionar, o bot recebe do Discord as informações de membros e mensagens do servidor Codify Community. Ele usa essas informações na hora, sem guardá-las, para:</p>
+    <ul>
+      <li><strong>Mensagens:</strong> responder a comandos, detectar mensagens no canal anti-bot, reconhecer a confirmação de bump do bot de divulgação e traduzir mensagens quando alguém pede. O conteúdo das mensagens não é salvo no nosso banco de dados.</li>
+      <li><strong>Perfil público do Discord</strong> (nome de usuário, apelido e avatar): exibir mensagens de boas-vindas e embeds com o seu nome.</li>
+      <li><strong>Cargos e permissões:</strong> verificar quem pode usar comandos de moderação e identificar a staff e os boosters do servidor.</li>
+    </ul>
+
+    <h2 id="armazenados">3. Dados que armazenamos</h2>
+    <p>Os dados abaixo ficam salvos no banco de dados do bot (MongoDB, hospedado em nuvem):</p>
+    <table>
+      <thead>
+        <tr><th>Dado</th><th>Quando é criado</th><th>Para quê</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>ID do Discord</td>
+          <td>Na primeira vez que um recurso precisa de um registro seu (ex.: um comando de cripto, um bump ou uma advertência)</td>
+          <td>Identificar o seu registro</td>
+        </tr>
+        <tr>
+          <td>Advertências (motivo, data e hora, código interno)</td>
+          <td>Quando a staff usa o comando de advertência em você</td>
+          <td>Histórico de moderação do servidor</td>
+        </tr>
+        <tr>
+          <td>Contagem de bumps</td>
+          <td>Quando você divulga o servidor pelo bot de bump</td>
+          <td>Ranking “top bumpers”</td>
+        </tr>
+        <tr>
+          <td>Saldo e carteira do jogo de cripto</td>
+          <td>Quando você usa os comandos de cripto</td>
+          <td>Funcionamento do jogo (valores fictícios)</td>
+        </tr>
+        <tr>
+          <td>ID e data de um banimento automático</td>
+          <td>Quando o sistema anti-bot bane uma conta</td>
+          <td>Remover o banimento automaticamente depois de cerca de 24 horas</td>
+        </tr>
+        <tr>
+          <td>ID, nome de usuário, avatar e cargo de staffs e boosters</td>
+          <td>Atualizado automaticamente a cada 10 minutos</td>
+          <td>Lista interna de staff e boosters (veja a seção 4)</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Também guardamos dados que não são pessoais, como as cotações das criptomoedas do jogo e o número total de membros e canais do servidor.</p>
+    <p>Além disso, os registros técnicos (logs) do servidor onde o bot roda podem conter IDs e nomes de usuário quando ocorre um erro ou uma ação automática, como um banimento do anti-bot. Esses registros servem só para corrigir problemas.</p>
+
+    <h2 id="site">4. Lista de staff e boosters</h2>
+    <p>Se você faz parte da <strong>staff</strong> (dono, administração ou moderação) ou é <strong>booster</strong> do servidor, o bot salva o seu nome de usuário, avatar, ID e cargo em uma lista no banco de dados, junto com o total de membros e canais do servidor. Hoje essa lista <strong>não é publicada</strong> em nenhum site ou página pública. Se um dia ela passar a ser exibida, esta política será atualizada antes disso.</p>
+
+    <h2 id="base">5. Por que usamos os dados</h2>
+    <p>Tratamos esses dados com base no <strong>legítimo interesse</strong> (art. 7º, IX, da LGPD) de manter o servidor seguro, moderado e funcionando, e para oferecer os recursos que você escolhe usar, como o jogo de cripto, o ranking e a tradução. Usamos os dados apenas para essas finalidades. Não os usamos para publicidade, não traçamos perfis e não vendemos nada a ninguém.</p>
+
+    <h2 id="compartilhamento">6. Compartilhamento com terceiros</h2>
+    <p>Não vendemos nem alugamos dados. Eles só passam pelos seguintes serviços, necessários para o bot funcionar:</p>
+    <ul>
+      <li><strong>Discord</strong>: a plataforma onde o bot roda. Veja a <a href="https://discord.com/privacy">Política de Privacidade do Discord</a>.</li>
+      <li><strong>Google Tradutor</strong>: quando você usa um comando de tradução, o texto ou a mensagem escolhida é enviado ao Google para ser traduzido. Não envie dados sensíveis para tradução. Veja a <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a>.</li>
+      <li><strong>MongoDB e provedor de hospedagem</strong>: armazenam o banco de dados e executam o bot.</li>    </ul>
+    <p>Esses serviços podem guardar dados fora do Brasil. Também podemos compartilhar dados quando a lei ou uma ordem judicial exigir.</p>
+
+    <h2 id="retencao">7. Por quanto tempo guardamos</h2>
+    <ul>
+      <li><strong>Banimento automático do anti-bot:</strong> o registro é apagado quando o banimento é removido, depois de cerca de 24 horas.</li>
+      <li><strong>Advertências:</strong> ficam até a staff removê-las ou até você pedir a exclusão, que será avaliada considerando a segurança do servidor.</li>
+      <li><strong>Bumps e jogo de cripto:</strong> ficam enquanto o recurso existir ou até você pedir a exclusão.</li>
+      <li><strong>Lista de staff e boosters:</strong> atualizada automaticamente enquanto você tiver o cargo.</li>
+    </ul>
+
+    <h2 id="seguranca">8. Segurança</h2>
+    <p>O banco de dados é acessado por conexão criptografada (TLS), e as credenciais do bot ficam fora do código-fonte. Apenas os mantenedores do bot têm acesso direto aos dados. Nenhum sistema é totalmente seguro, mas tomamos medidas razoáveis para proteger as informações.</p>
+
+    <h2 id="direitos">9. Seus direitos</h2>
+    <p>Pela LGPD, você pode pedir, a qualquer momento:</p>
+    <ul>
+      <li>confirmação de que tratamos dados seus e acesso a eles;</li>
+      <li>correção de dados incompletos ou errados;</li>
+      <li>exclusão dos seus dados ou oposição ao tratamento;</li>
+      <li>informações sobre com quem os dados são compartilhados.</li>
+    </ul>
+    <p>Para isso, fale com a staff (seção 12). Podemos pedir que você confirme que é o dono da conta do Discord. Você também pode reclamar à Autoridade Nacional de Proteção de Dados (ANPD).</p>
+
+    <h2 id="menores">10. Crianças e adolescentes</h2>
+    <p>O bot segue a idade mínima exigida pelos <a href="https://discord.com/terms">Termos de Serviço do Discord</a>. Não coletamos dados de idade e não temos intenção de tratar dados de quem não pode usar o Discord. Se você souber de um caso assim, avise a staff para que os dados sejam removidos.</p>
+
+    <h2 id="alteracoes">11. Alterações nesta política</h2>
+    <p>Podemos atualizar esta política quando o bot mudar. A data no topo mostra a última atualização. Mudanças importantes serão avisadas no servidor.</p>
+
+    <h2 id="contato">12. Contato</h2>
+    <p>Não temos site nem e-mail de atendimento. Para dúvidas ou pedidos sobre os seus dados, entre no servidor e fale com um membro da staff: <a href="https://discord.gg/hU27wXZEns">Codify Community no Discord</a>.</p>
+  </main>
+
+  <footer>
+    Codify Community · <a href="termos.html">Termos de Serviço</a> · <a href="privacidade.html">Política de Privacidade</a>
+  </footer>
+</body>
+</html>
